@@ -1,0 +1,6 @@
+{
+  "name": "FACEIT Widget",
+  "description": "Настраиваемый виджет рейтинга ELO, уровня и статистики FACEIT с выбором цветов, размера и отображаемых данных",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

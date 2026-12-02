@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FACEIT Widget</string>
+    <string name="widget_description">Рейтинг ELO, уровень FACEIT, статистика W/L, K/D и график матчей</string>
+    <string name="widget_tap_to_link">Нажмите, чтобы привязать FACEIT</string>
+</resources>
